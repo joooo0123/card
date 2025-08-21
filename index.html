@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <title>مكوّن التقييم التفاعلي</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    
+    <div id="rating-card" class="card">
+      <h1>How did we do</h1>
+      <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Labore, consectetur.</p>
+      <div class="ratings">
+        <button class="rating-btn">5</button>
+        <button class="rating-btn">4</button>
+        <button class="rating-btn">3</button>
+        <button class="rating-btn">2</button>
+        <button class="rating-btn">1</button>
+      </div>
+      <button id="submit-btn" class="submit-btn" >submit</button>
+    </div>
+
+    
+    <div id="thankyou-card" class="card hidden">
+      <p>you selcted<span id="selected-rating"></span> of 5</p>
+      <h2>شكراً لك!</h2>
+    </div>
+  </div>
+
+  <script src="scripts.js"></script>
+</body>
+</html>
